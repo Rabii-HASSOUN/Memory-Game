@@ -1,0 +1,12 @@
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, 100px); 
+  gap: 10px; 
+}
+
+#grid img {
+  width: 100px;   
+  height: 100px;   
+  object-fit: cover;
+}
+
